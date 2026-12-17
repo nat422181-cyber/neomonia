@@ -1,0 +1,6 @@
+{
+  "name": "ChestScan Demo",
+  "description": "Student transfer-learning demo predicting Normal lungs vs. Pneumonia from chest X-rays using a lightweight pretrained model adapted with 50 labelled images.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
